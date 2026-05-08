@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>خدمات إنستاغرام المجانية — Ammin</title>
+<meta name="google-adsense-account" content="ca-pub-7363452273240253"/>
+<link rel="stylesheet" href="css/main.css"/>
+<link rel="stylesheet" href="css/services.css"/>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7363452273240253" crossorigin="anonymous"></script>
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+</head>
+<body>
+
+<div class="bg-canvas">
+  <div class="bg-orb orb1"></div>
+  <div class="bg-orb orb2"></div>
+  <div class="bg-orb orb3"></div>
+  <div class="bg-orb orb4"></div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">A</div>
+    <span class="nav-logo-text">Ammin</span>
+  </a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="#" id="logoutBtn">تسجيل الخروج</a></li>
+  </ul>
+</nav>
+
+<!-- TOP AD -->
+<div style="padding:80px 20px 0;text-align:center;position:relative;z-index:1">
+  <div class="ad-wrap" style="max-width:728px;margin:0 auto">
+    <div class="ad-lbl">إعلان</div>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7363452273240253" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="srv-hero">
+  <div>
+    <div class="hero-badge"><span class="hero-badge-dot"></span> خدمات إنستاغرام المجانية</div>
+    <h1 class="hero-title" style="font-size:clamp(28px,5vw,56px)">
+      احصل على <span class="grad-text">متابعين حقيقيين</span><br/>في دقائق معدودة
+    </h1>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div style="max-width:720px;margin:0 auto;padding:0 20px 80px;position:relative;z-index:1">
+
+  <!-- AD -->
+  <div class="ad-wrap" style="margin-bottom:24px">
+    <div class="ad-lbl">إعلان</div>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7363452273240253" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  </div>
+
+  <!-- SERVICE CARD -->
+  <div class="srv-card">
+
+    <!-- STEP 1: Username -->
+    <div id="step-username">
+      <div class="step-header">
+        <div class="step-header-num">1</div>
+        <div>
+          <div class="step-header-title">🔍 ابحث عن حسابك</div>
+          <div class="step-header-desc">أدخل اسم مستخدم إنستاغرام الخاص بك</div>
+        </div>
+      </div>
+      <div class="ig-row">
+        <input type="text" class="form-input" id="igInput" placeholder="اسم_المستخدم" dir="ltr"/>
+        <button class="ig-search-btn" id="igSearchBtn">
+          <span id="igSearchTxt">بحث</span>
+          <span id="igSearchSpin" style="display:none">⏳</span>
+        </button>
+      </div>
+
+      <!-- Account Preview -->
+      <div class="acc-preview" id="accPreview">
+        <img class="acc-avatar" id="accImg" src="" alt="" style="display:none"/>
+        <div class="acc-avatar-init" id="accInit">?</div>
+        <div class="acc-info">
+          <div class="acc-name" id="accName">—</div>
+          <div class="acc-stats">
+            <div class="acc-stat">متابعون: <strong id="accFollowers">—</strong></div>
+            <div class="acc-stat">يتابع: <strong id="accFollowing">—</strong></div>
+          </div>
+        </div>
+        <button class="confirm-btn" id="confirmBtn">✅ هذا حسابي</button>
+      </div>
+    </div>
+
+    <!-- STEP 2: Followers -->
+    <div id="step-followers" style="display:none">
+      <div class="step-header">
+        <div class="step-header-num">2</div>
+        <div>
+          <div class="step-header-title">👥 اختر عدد المتابعين</div>
+          <div class="step-header-desc">100 إلى 300 مجاني، 400 إلى 500 مغلق</div>
+        </div>
+      </div>
+      <div class="fol-grid" id="folGrid"></div>
+      <div class="fol-hint">💡 يمكنك الحصول على الخدمة مرة كل <strong style="color:var(--p3)">10 ساعات</strong> لكل حساب</div>
+      <button class="btn-primary" id="folNextBtn" style="margin-top:24px;opacity:.4" disabled>التالي →</button>
+    </div>
+
+    <!-- STEP 3: Device -->
+    <div id="step-device" style="display:none">
+      <div class="step-header">
+        <div class="step-header-num">3</div>
+        <div>
+          <div class="step-header-title">📱 نوع الجهاز</div>
+          <div class="step-header-desc">اختر نظام التشغيل الخاص بك</div>
+        </div>
+      </div>
+      <div class="device-grid">
+        <div class="device-opt" id="devAndroid" onclick="pickDevice('android')">
+          <div class="device-icon">🤖</div>
+          <div class="device-name">Android</div>
+        </div>
+        <div class="device-opt" id="devIphone" onclick="pickDevice('iphone')">
+          <div class="device-icon">🍎</div>
+          <div class="device-name">iPhone</div>
+        </div>
+      </div>
+      <button class="btn-primary" id="devNextBtn" style="margin-top:24px;opacity:.4" disabled>التالي →</button>
+    </div>
+
+    <!-- STEP 4: Verify -->
+    <div id="step-verify" style="display:none">
+      <div class="step-header">
+        <div class="step-header-num">4</div>
+        <div>
+          <div class="step-header-title">🔗 التحقق من الاشتراك</div>
+          <div class="step-header-desc">اشترك في القنوات لتفعيل الخدمة مجاناً</div>
+        </div>
+      </div>
+      <div class="verify-box">
+        <div class="verify-title">⚠️ الاشتراك إلزامي لتفعيل الخدمة</div>
+        <div class="verify-links">
+          <a href="https://youtube.com/@drave_n_1?si=jN5KbUaixI4v-wO2" target="_blank" class="verify-link" onclick="startVerify('yt')">
+            <span class="verify-link-icon">▶️</span>
+            <span>اشترك في قناة YouTube</span>
+            <div class="verify-badge" id="yt-badge">○</div>
+          </a>
+          <a href="https://www.instagram.com/amin_amin_f.1?igsh=YzdsbThkOGd0bWJ0&utm_source=qr" target="_blank" class="verify-link" onclick="startVerify('ig')">
+            <span class="verify-link-icon">📸</span>
+            <span>تابع حسابنا على Instagram</span>
+            <div class="verify-badge" id="ig-badge">○</div>
+          </a>
+        </div>
+        <div class="verify-timer" id="verifyTimer" style="display:none">⏳ انتظر <span id="vTimerNum">5</span> ثواني للتحقق...</div>
+      </div>
+      <button class="btn-primary" id="verifyDoneBtn" style="opacity:.4" disabled>تأكيد الاشتراك ✅</button>
+    </div>
+
+    <!-- STEP 5: Confirm & Send -->
+    <div id="step-get" style="display:none">
+      <div class="step-header">
+        <div class="step-header-num">5</div>
+        <div>
+          <div class="step-header-title">🎯 تأكيد وإرسال الطلب</div>
+          <div class="step-header-desc">راجع تفاصيل طلبك قبل الإرسال</div>
+        </div>
+      </div>
+
+      <div class="summary-box">
+        <div class="summary-row"><span class="summary-key">👤 الحساب</span><span class="summary-val" id="sumUser">—</span></div>
+        <div class="summary-row"><span class="summary-key">👥 عدد المتابعين</span><span class="summary-val grad-g" id="sumFollowers">—</span></div>
+        <div class="summary-row"><span class="summary-key">📱 نوع الجهاز</span><span class="summary-val" id="sumDevice">—</span></div>
+        <div class="summary-row"><span class="summary-key">⚙️ نوع الخدمة</span><span class="summary-val">متابعون إنستاغرام</span></div>
+        <div class="summary-row"><span class="summary-key">📍 الموقع</span><span class="summary-val" id="sumLocation">جاري التحديد...</span></div>
+      </div>
+
+      <button class="get-btn" id="getBtn">🚀 الحصول على المتابعين</button>
+
+      <!-- Progress -->
+      <div class="prog-section" id="progSection">
+        <div class="prog-header">
+          <span>جاري معالجة الطلب...</span>
+          <span id="progPct">0%</span>
+        </div>
+        <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
+      </div>
+
+      <!-- Success -->
+      <div class="success-box" id="successBox">
+        <div class="success-icon">🎉</div>
+        <div class="success-title">تم إرسال طلبك بنجاح!</div>
+        <div class="success-sub">سيتم إرسال المتابعين إلى حسابك خلال ساعة واحدة</div>
+        <div class="success-redirect">إعادة التوجيه خلال <span id="redTimer">5</span> ثواني...</div>
+      </div>
+    </div>
+
+  </div><!-- end srv-card -->
+
+  <!-- BOTTOM AD -->
+  <div class="ad-wrap" style="margin-top:24px">
+    <div class="ad-lbl">إعلان</div>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7363452273240253" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  </div>
+
+</div>
+
+<footer class="footer">
+  <div class="footer-bottom" style="max-width:1280px;margin:0 auto">
+    <p class="copy">© 2024 <span>Ammin</span>. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+
+<div class="toast-container" id="toastContainer"></div>
+
+<script>
+(function(){const c=document.querySelector('.bg-canvas');for(let i=0;i<15;i++){const p=document.createElement('div');p.className='particle';p.style.cssText=`left:${Math.random()*100}%;animation-duration:${8+Math.random()*12}s;animation-delay:${Math.random()*15}s;width:${1+Math.random()*2}px;height:${1+Math.random()*2}px;opacity:${.3+Math.random()*.5}`;c.appendChild(p);}})();
+(adsbygoogle=window.adsbygoogle||[]).push({});
+(adsbygoogle=window.adsbygoogle||[]).push({});
+(adsbygoogle=window.adsbygoogle||[]).push({});
+</script>
+<script type="module" src="js/services.js"></script>
+</body>
+</html>
